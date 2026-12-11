@@ -1,5 +1,7 @@
 # CiteWise AI: Academic Reference Finder
 
+[![CI](https://github.com/quantamsage/citewise-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/quantamsage/citewise-ai/actions/workflows/ci.yml)
+
 CiteWise AI helps students and teachers find **real** academic references for an essay topic or an existing essay. It searches [Crossref](https://www.crossref.org/) and [OpenAlex](https://openalex.org/), removes duplicate records, ranks results by relevance, and formats citations in **APA 7** or **Harvard** style. If you already have a source, paste its **DOI** to get a correctly formatted citation straight from the publisher's record. CiteWise never makes up publications, authors, DOIs or years.
 
 ---
